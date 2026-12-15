@@ -1,0 +1,1 @@
+# MPA mode: no SPA catch-all rewrite (prevents Cloudflare infinite redirect loop)
