@@ -3,6 +3,7 @@
 **¡Aventura Española!** is a comprehensive, story-driven educational Spanish learning adventure game designed for English-speaking travelers exploring Spain from A1 beginner to certified Level I mastery.
 
 The course curriculum is strictly aligned with the official academic **BAESP101 Spanish Level I** university syllabus (15 Lecture Hours) and supported by the communicative framework of **Nuevo Español sin Fronteras (ESF 1)** and **Aula Internacional 1**.
+espanolapp.vercel.app
 
 ---
 
